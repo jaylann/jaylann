@@ -1,6 +1,6 @@
 <svg width="467" height="195" viewBox="0 0 467 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
   <title id="titleId">Justin Lanfermann's GitHub Stats</title>
-  <desc id="descId">Total Stars Earned: 124, Total Commits (last year): 12463, Total PRs: 6197, Total Issues: 4354, Contributed to (last year): 108. 21473 contributions in the last year.</desc>
+  <desc id="descId">Total Stars Earned: 124, Total Commits (last year): 12518, Total PRs: 6242, Total Issues: 4406, Contributed to (last year): 108. 21625 contributions in the last year.</desc>
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #6E60D8; animation: fadeIn 0.8s ease-in-out forwards; }
     .stat { font: 700 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #8B949E; }
@@ -21,7 +21,7 @@
     <g transform="translate(390.5, 47.5)">
       <circle class="ring-rim" cx="-10" cy="8" r="40"/>
       <circle class="ring" cx="-10" cy="8" r="40" transform="rotate(-90 -10 8)"/>
-      <text class="ring-value" x="-10" y="8" text-anchor="middle">21.5k</text>
+      <text class="ring-value" x="-10" y="8" text-anchor="middle">21.6k</text>
       <text class="ring-label" x="-10" y="24" text-anchor="middle">contributions</text>
     </g>
       <g transform="translate(0, 0)">
