@@ -1,6 +1,6 @@
 <svg width="300" height="165" viewBox="0 0 300 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="langTitle langDesc">
   <title id="langTitle">Most Used Languages</title>
-  <desc id="langDesc">TypeScript 40.99%, Swift 29.63%, Python 25.11%, PHP 1.67%, Java 1.42%, Dart 1.18%</desc>
+  <desc id="langDesc">TypeScript 42.49%, Swift 28.88%, Python 24.47%, PHP 1.62%, Java 1.39%, Dart 1.15%</desc>
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #6E60D8; animation: fadeIn 0.8s ease-in-out forwards; }
     .stat { font: 700 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #8B949E; }
@@ -19,41 +19,41 @@
   <g transform="translate(25, 35)"><text x="0" y="0" class="header">Most Used Languages</text></g>
   <g transform="translate(25, 55)">
     <mask id="bar"><rect x="0" y="0" width="250" height="8" fill="white" rx="5"/></mask>
-    <rect mask="url(#bar)" x="0.00" y="0" width="102.48" height="8" fill="#3178c6"/><rect mask="url(#bar)" x="102.48" y="0" width="74.08" height="8" fill="#F05138"/><rect mask="url(#bar)" x="176.56" y="0" width="62.77" height="8" fill="#3572A5"/><rect mask="url(#bar)" x="239.33" y="0" width="4.17" height="8" fill="#4F5D95"/><rect mask="url(#bar)" x="243.50" y="0" width="3.56" height="8" fill="#b07219"/><rect mask="url(#bar)" x="247.06" y="0" width="2.94" height="8" fill="#00B4AB"/>
+    <rect mask="url(#bar)" x="0.00" y="0" width="106.22" height="8" fill="#3178c6"/><rect mask="url(#bar)" x="106.22" y="0" width="72.21" height="8" fill="#F05138"/><rect mask="url(#bar)" x="178.42" y="0" width="61.18" height="8" fill="#3572A5"/><rect mask="url(#bar)" x="239.60" y="0" width="4.06" height="8" fill="#4F5D95"/><rect mask="url(#bar)" x="243.67" y="0" width="3.47" height="8" fill="#b07219"/><rect mask="url(#bar)" x="247.14" y="0" width="2.86" height="8" fill="#00B4AB"/>
       <g transform="translate(0, 25)">
         <g class="stagger" style="animation-delay: 450ms">
           <circle cx="5" cy="6" r="5" fill="#3178c6"/>
-          <text class="lang-name" x="15" y="10">TypeScript 40.99%</text>
+          <text class="lang-name" x="15" y="10">TypeScript 42.49%</text>
         </g>
       </g>
       <g transform="translate(0, 50)">
         <g class="stagger" style="animation-delay: 600ms">
           <circle cx="5" cy="6" r="5" fill="#F05138"/>
-          <text class="lang-name" x="15" y="10">Swift 29.63%</text>
+          <text class="lang-name" x="15" y="10">Swift 28.88%</text>
         </g>
       </g>
       <g transform="translate(0, 75)">
         <g class="stagger" style="animation-delay: 750ms">
           <circle cx="5" cy="6" r="5" fill="#3572A5"/>
-          <text class="lang-name" x="15" y="10">Python 25.11%</text>
+          <text class="lang-name" x="15" y="10">Python 24.47%</text>
         </g>
       </g>
       <g transform="translate(150, 25)">
         <g class="stagger" style="animation-delay: 450ms">
           <circle cx="5" cy="6" r="5" fill="#4F5D95"/>
-          <text class="lang-name" x="15" y="10">PHP 1.67%</text>
+          <text class="lang-name" x="15" y="10">PHP 1.62%</text>
         </g>
       </g>
       <g transform="translate(150, 50)">
         <g class="stagger" style="animation-delay: 600ms">
           <circle cx="5" cy="6" r="5" fill="#b07219"/>
-          <text class="lang-name" x="15" y="10">Java 1.42%</text>
+          <text class="lang-name" x="15" y="10">Java 1.39%</text>
         </g>
       </g>
       <g transform="translate(150, 75)">
         <g class="stagger" style="animation-delay: 750ms">
           <circle cx="5" cy="6" r="5" fill="#00B4AB"/>
-          <text class="lang-name" x="15" y="10">Dart 1.18%</text>
+          <text class="lang-name" x="15" y="10">Dart 1.15%</text>
         </g>
       </g>
   </g>
